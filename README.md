@@ -29,12 +29,12 @@ Currently working on **Elden Ring Toolkit**.
 
 ## Current project
 
-[![Elden Ring Toolkit](https://img.shields.io/badge/Elden_Ring_Toolkit-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kzexyz/EldenRingToolkit)
+[![Elden Ring Toolkit](https://img.shields.io/badge/Elden_Ring_Toolkit-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karx3/EldenRingToolkit)
 
 A modding toolkit for Elden Ring on Windows.
 
-[![Releases](https://img.shields.io/badge/Releases-238636?style=flat&logo=github&logoColor=white)](YOUR_RELEASES_LINK)
-[![Issues](https://img.shields.io/badge/Issues-DA3633?style=flat&logo=github&logoColor=white)](YOUR_ISSUES_LINK)
+[![Releases](https://img.shields.io/badge/Releases-238636?style=flat&logo=github&logoColor=white)](https://github.com/karx3/EldenRingToolkit/releases)
+[![Issues](https://img.shields.io/badge/Issues-DA3633?style=flat&logo=github&logoColor=white)](https://github.com/karx3/EldenRingToolkit/issues)
 
 ---
 
