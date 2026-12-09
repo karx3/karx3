@@ -42,7 +42,7 @@ A modding toolkit for Elden Ring on Windows.
 
 [![Kane's Repo](https://img.shields.io/badge/Kane%27s_Repo-181717?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/karx3/repo)
 
-An archive of old Cydia packages for legacy iOS 5 and iOS 6.
+An archive of old jailbreak tweaks for legacy iOS.
 
 ---
 
