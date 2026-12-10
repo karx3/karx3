@@ -40,9 +40,9 @@ A modding toolkit for Elden Ring on Windows.
 
 ## Other projects
 
-[![Kane's Repo](https://img.shields.io/badge/Kane%27s_Repo-181717?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/karx3/repo)
+[![Kane's Archive](https://img.shields.io/badge/Kane%27s_Archive-181717?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/karx3/archive)
 
-An archive of old jailbreak tweaks for legacy iOS.
+Archive of old tweaks for legacy iOS.
 
 ---
 
