@@ -1,4 +1,5 @@
-#  𝙺𝚊𝚗𝚎
+#  Kane
+
 
 Hello, I make tools and mods for games I like.
 
