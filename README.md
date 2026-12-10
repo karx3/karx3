@@ -16,22 +16,11 @@ Currently working on **Elden Ring Toolkit**.
 
 ---
 
-## Languages and tools I use
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat&logo=windows&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat&logo=visualstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
----
-
 ## Current project
 
 [![Elden Ring Toolkit](https://img.shields.io/badge/Elden_Ring_Toolkit-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karx3/EldenRingToolkit)
 
-A modding toolkit for Elden Ring on Windows.
+A modding tool for Elden Ring on Windows.
 
 [![Releases](https://img.shields.io/badge/Releases-238636?style=flat&logo=github&logoColor=white)](https://github.com/karx3/EldenRingToolkit/releases)
 [![Issues](https://img.shields.io/badge/Issues-DA3633?style=flat&logo=github&logoColor=white)](https://github.com/karx3/EldenRingToolkit/issues)
